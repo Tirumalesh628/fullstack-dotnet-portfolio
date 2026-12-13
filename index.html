@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tirumalesh N K | Full Stack .NET Developer</title>
+<meta name="description" content="Portfolio of Tirumalesh N K, a Full Stack .NET Developer in Bengaluru working with C#, .NET Core, Web API, Angular and SQL Server.">
+<meta property="og:title" content="Tirumalesh N K | Full Stack .NET Developer">
+<meta property="og:description" content="C#, .NET Core, Web API, Angular and SQL Server.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%234f3ff0'/><text x='32' y='43' font-size='30' font-family='Arial' text-anchor='middle' fill='white'>TN</text></svg>">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700&family=Manrope:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--primary:#4f3ff0;--secondary:#0d9488;--bg:#f5f6fc;--text:#171a33;--card:#fff;--line:#dfe1f0;--font:'Manrope',system-ui,sans-serif;--head:'Sora',system-ui,sans-serif;--radius:16px;--space:88px}
+[data-theme=dark]{--bg:#101226;--text:#eceefe;--card:#1a1d38;--line:#31355c}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.7 var(--font);overflow-wrap:anywhere}
+h1,h2,h3{font-family:var(--head);line-height:1.15;margin:0 0 12px}h1{font-size:clamp(2.5rem,7vw,4.8rem);letter-spacing:-.03em}h2{font-size:2rem}h3{font-size:1.1rem}
+a{color:var(--primary)}img{max-width:100%}.wrap{max-width:1080px;margin:auto;padding:0 20px}
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:16px;min-height:68px;flex-wrap:wrap}
+.brand{font:700 1.1rem var(--head);margin-right:auto;text-decoration:none;color:var(--text)}
+nav{display:flex;gap:14px;align-items:center;flex-wrap:wrap}nav a:not(.btn){color:var(--text);text-decoration:none;font-size:.9rem}
+.btn,button{font:600 .9rem var(--font);border:1px solid var(--line);background:var(--card);color:var(--text);padding:8px 16px;border-radius:99px;cursor:pointer;text-decoration:none;display:inline-block;transition:transform .2s}
+.btn:hover,button:hover{transform:translateY(-2px);border-color:var(--primary)}.pri{background:var(--primary);color:#fff;border-color:var(--primary)}
+:focus-visible{outline:3px solid var(--secondary);outline-offset:2px}#menu{display:none}
+.hero{display:grid;grid-template-columns:1.4fr 1fr;gap:48px;align-items:center;padding-top:72px;padding-bottom:40px;animation:in .7s both}
+@keyframes in{from{opacity:0;transform:translateY(16px)}}
+.lead{font-size:1.15rem;max-width:56ch}.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.photo{position:relative;padding-bottom:50px}
+.avatar{aspect-ratio:4/5;width:100%;max-width:340px;margin-left:auto;border-radius:180px 180px var(--radius) var(--radius);background:linear-gradient(160deg,var(--primary),var(--secondary));display:grid;place-items:center;color:#fff;font:700 4rem var(--head);overflow:hidden}
+.avatar img{width:100%;height:100%;object-fit:cover;grid-area:1/1}
+.api{position:absolute;bottom:0;left:0;background:#15172e;color:#e8eaff;border-radius:var(--radius);padding:14px 18px;font:.78rem/1.7 Consolas,monospace;box-shadow:0 18px 40px #15172e55;white-space:pre-wrap}.api b{color:#5eead4}
+section.wrap{padding-top:var(--space)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px;transition:.25s}.card:hover{border-color:var(--primary);transform:translateY(-3px)}
+.card img{width:100%;height:180px;object-fit:cover;border-radius:calc(var(--radius) - 6px);margin-bottom:12px}
+.tags{display:flex;flex-wrap:wrap;gap:8px}.tags span{border:1px solid var(--line);border-radius:8px;padding:3px 12px;font-size:.85rem}
+.time{border-left:2px solid var(--primary);padding-left:28px;display:grid;gap:18px}.time .card{position:relative}
+.time .card:before{content:"";position:absolute;left:-35px;top:30px;width:12px;height:12px;border-radius:50%;background:var(--primary)}
+.cta{background:#1d1a4d;color:#fff;border-radius:calc(var(--radius)*2);padding:44px 28px}.cta a:not(.pri){color:#171a33;background:#fff}
+footer{margin-top:var(--space);border-top:1px solid var(--line);padding:24px 0}
+dialog{border:1px solid var(--line);border-radius:var(--radius);background:var(--bg);color:var(--text);width:min(720px,94vw);max-height:90vh;padding:20px}dialog::backdrop{background:#0b0d1fbb}
+label{display:block;font-size:.85rem;margin:8px 0}input:not([type=checkbox]),textarea,select{display:block;width:100%;padding:8px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--text);font:inherit}
+details{border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin:8px 0;background:var(--card)}summary{cursor:pointer;font-weight:600}fieldset{border:0;border-top:1px solid var(--line);padding:8px 0}
+.bar{position:sticky;top:-20px;background:var(--bg);padding:10px 0;display:flex;gap:8px;flex-wrap:wrap;z-index:1}
+#dock{position:fixed;right:14px;bottom:14px;z-index:6;display:flex;gap:8px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:99px;padding:8px 12px}
+#toast{position:fixed;left:50%;bottom:80px;transform:translateX(-50%);background:#15172e;color:#fff;padding:10px 18px;border-radius:10px;z-index:9}
+[hidden]{display:none!important}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.avatar{margin:auto}#menu{display:block}nav{display:none;width:100%;padding-bottom:14px}nav.open{display:flex;flex-direction:column}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="brand" href="#home"></a><button id="menu" aria-label="Toggle menu" aria-expanded="false">☰</button><nav aria-label="Main"></nav></div></header>
+<main></main>
+<footer><div class="wrap row"></div></footer>
+<div id="dock" hidden></div>
+<dialog id="dlg" aria-label="Admin"></dialog>
+<div id="toast" role="status" hidden></div>
+<script type="application/json" id="seed">{}</script>
+<script>
+const SOURCE='<!DOCTYPE html>\n'+document.documentElement.outerHTML; // pristine copy, used by "Export website"
+
+/* ===== ADMIN CONFIG: change these two values before publishing ===== */
+const ADMIN_PASSWORD='ChangeMe@123';
+const IDLE_MINUTES=10;
+/* Casual protection only: anyone who reads this source can see or bypass it. */
+
+const DEFAULTS={
+profile:{name:'Tirumalesh N K',title:'Full Stack .NET Developer',intro:'I build and support enterprise web applications with .NET Core, C#, Angular and SQL Server.',email:'tirumalesh628@gmail.com',phone:'+91 7975986192',location:'Bengaluru',photo:'profile.jpg',resume:'resume.pdf',linkedin:'',github:'',other:''},
+about:{text:'Full Stack .NET Developer with about 4 years of experience building scalable enterprise web applications using .NET Core, C#, Web API, Angular, SQL Server and Entity Framework. My work includes RESTful services and production support within large-scale healthcare systems. I work well both independently and in distributed teams.',interests:'',goals:'',strengths:'Problem solving\nCommunication\nCross-team collaboration\nProduction issue analysis'},
+skills:[
+{category:'Backend',items:'C#, ASP.NET, .NET Core, ASP.NET MVC, Web API, RESTful Services'},
+{category:'Frontend',items:'JavaScript, HTML, CSS, Angular (Basics)'},
+{category:'Database',items:'SQL Server, Entity Framework'},
+{category:'Tools and practices',items:'Git, GitHub, Visual Studio, IIS'},
+{category:'Testing and quality',items:'Debugging, Production issue analysis'},
+{category:'Soft skills',items:'Problem solving, Communication, Cross-team collaboration'}],
+experience:[
+{role:'Technology Analyst',company:'Infosys',duration:'Current, 6 months',points:'Develop and enhance full-stack web applications using .NET Core and Angular for scalable, high-performance enterprise systems\nBuild and consume RESTful APIs to support responsive UI behaviour\nCollaborate with distributed teams to deliver secure, maintainable solutions\nUse Git and GitHub for version control, code reviews and controlled deployments',wins:''},
+{role:'Senior System Engineer',company:'Infosys',duration:'2 years',points:'Led production development and issue resolution for large healthcare applications built on C#, ASP.NET, .NET Core and SQL Server\nImplemented Entity Framework backend enhancements to improve data access performance and reliability\nSupported and enhanced features integrated with Angular frontends\nMentored junior developers and upheld coding standards',wins:'Reduced turnaround time for critical defects through structured debugging and root-cause analysis'},
+{role:'System Engineer',company:'Infosys',duration:'1.8 years',points:'Contributed to coding, testing, deployment and production support\nAssisted in building and maintaining RESTful web services\nWorked on provider enhancement requests while ensuring stability and performance\nGained hands-on experience in JavaScript, HTML, C# and SQL',wins:''}],
+projects:[
+['Healthcare enterprise applications','Production development and issue resolution for large healthcare applications, as Senior System Engineer at Infosys.','C#, ASP.NET, .NET Core, SQL Server, Entity Framework, Angular','Entity Framework enhancements for data access performance and reliability\nSupport for features integrated with Angular frontends\nFaster turnaround on critical defects through root-cause analysis'],
+['Full-stack enterprise web applications','Developing and enhancing scalable, high-performance enterprise systems, as Technology Analyst at Infosys.','.NET Core, Angular, REST APIs, Git, GitHub','RESTful APIs supporting responsive UI behaviour\nSecure, maintainable solutions built with distributed teams\nCode reviews and controlled deployments'],
+['Web services and provider enhancements','Full-cycle development and provider enhancement requests, as System Engineer at Infosys.','C#, JavaScript, HTML, SQL, REST','Helped build and maintain RESTful web services\nCoding, testing, deployment and production support']
+].map(([title,description,tags,features])=>({title,description,image:'',tags,features,github:'',demo:''})),
+education:[{degree:'Electronics and Communication Engineering',school:'Ballari Institute of Technology and Management (Visvesvaraya Technological University, Belagavi)',year:'2017–2021',notes:''}],
+certifications:['ASP.NET Core Full Stack Developer','Developing Services using ASP.NET Core Web API','Entity Framework Core','DBMS using SQL'].map(n=>({name:'Infosys Certified: '+n})),
+achievements:['Infosys HiLife Award, FY’26, for exceptional work and impact','Award for outstanding contribution to the organization','Insta Award from the organization','Promoted to Senior System Engineer within 18 months at Infosys'].map(name=>({name})),
+theme:{mode:'light',primary:'#4f3ff0',secondary:'#0d9488',bg:'',text:'',font:'Manrope',radius:'16',space:'88'},
+sections:[['about','About'],['skills','Skills'],['experience','Experience'],['projects','Projects'],['education','Education'],['certifications','Certifications and awards'],['contact','Contact']].map(([id,title])=>({id,title,show:true}))
+};
+
+const $=s=>document.querySelector(s), copy=o=>JSON.parse(JSON.stringify(o));
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const url=u=>{u=String(u||'').trim();return /^(https?:|mailto:|data:(image\/|application\/pdf))/i.test(u)||!/^[a-z][\w+.-]*:/i.test(u)?esc(u):''};
+const list=(s,sep)=>String(s||'').split(sep).map(x=>x.trim()).filter(Boolean);
+function merge(base,x){ // keeps the expected shape, ignores bad values
+ if(Array.isArray(base))return Array.isArray(x)?x.filter(i=>i&&typeof i=='object').map(i=>merge(base[0],i)):copy(base);
+ if(base&&typeof base=='object')return Object.fromEntries(Object.keys(base).map(k=>[k,merge(base[k],x?.[k])]));
+ return typeof x==typeof base?x:base;
+}
+let seed=DEFAULTS;try{seed=merge(DEFAULTS,JSON.parse($('#seed').textContent))}catch{}
+let data=copy(seed),draft,admin=false,timer,open=new Set(['profile']);
+
+/* ---------- storage (IndexedDB holds text, settings and files) ---------- */
+const db=(mode,fn)=>new Promise((ok,no)=>{const r=indexedDB.open('portfolio',1);r.onupgradeneeded=()=>r.result.createObjectStore('kv');r.onerror=()=>no(r.error);
+ r.onsuccess=()=>{const t=r.result.transaction('kv',mode),q=fn(t.objectStore('kv'));t.oncomplete=()=>{r.result.close();ok(q.result)};t.onerror=t.onabort=()=>no(t.error)}});
+const toast=m=>{const t=$('#toast');($('#dlg').open?$('#dlg'):document.body).append(t);t.textContent=m;t.hidden=false;clearTimeout(t.h);t.h=setTimeout(()=>t.hidden=true,3000)};
+
+/* ---------- public site ---------- */
+const link=(u,t,cls='btn')=>url(u)?`<a class="${cls}" href="${url(u)}"${/^http/i.test(u)?' target="_blank" rel="noopener"':''}>${t}</a>`:'';
+const socials=p=>link(p.linkedin,'LinkedIn')+link(p.github,'GitHub')+link(p.other,'More');
+const resume=p=>url(p.resume)?`<a class="btn pri" href="${url(p.resume)}" download="resume.pdf">Download resume</a>`:'';
+function render(d){
+ const p=d.profile,t=d.theme,r=document.documentElement,shown=d.sections.filter(s=>s.show);
+ r.dataset.theme=t.mode;
+ for(const [k,v] of Object.entries({primary:t.primary,secondary:t.secondary,bg:t.bg,text:t.text,radius:t.radius+'px',space:t.space+'px',font:t.font+',system-ui,sans-serif'}))v?r.style.setProperty('--'+k,v):r.style.removeProperty('--'+k);
+ $('.brand').textContent=p.name;
+ $('nav').innerHTML='<a href="#home">Home</a>'+shown.map(s=>`<a href="#${esc(s.id)}">${esc(s.id=='certifications'?'Awards':s.title)}</a>`).join('')+resume(p)+(admin?'':'<button data-a="login">Admin login</button>');
+ const cards=(a,f)=>`<div class="grid">${a.map(x=>`<article class="card">${f(x)}</article>`).join('')}</div>`;
+ const lis=a=>a.length?`<ul>${a.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:'';
+ const body={
+  about:()=>`<p class="lead">${esc(d.about.text)}</p>`+cards([['Key strengths','strengths'],['Professional interests','interests'],['Career goals','goals']].filter(x=>d.about[x[1]]),x=>`<h3>${x[0]}</h3>${lis(list(d.about[x[1]],'\n'))}`),
+  skills:()=>cards(d.skills,x=>`<h3>${esc(x.category)}</h3><div class="tags">${list(x.items,',').map(i=>`<span>${esc(i)}</span>`).join('')}</div>`),
+  experience:()=>`<div class="time">${d.experience.map(x=>`<article class="card"><h3>${esc(x.role)}, ${esc(x.company)}</h3><small>${esc(x.duration)}</small>${lis(list(x.points,'\n'))}${x.wins?'<strong>Achievements</strong>'+lis(list(x.wins,'\n')):''}</article>`).join('')}</div>`,
+  projects:()=>cards(d.projects,x=>`${url(x.image)?`<img src="${url(x.image)}" alt="${esc(x.title)}" loading="lazy">`:''}<h3>${esc(x.title)}</h3><p>${esc(x.description)}</p>${lis(list(x.features,'\n'))}<div class="tags">${list(x.tags,',').map(i=>`<span>${esc(i)}</span>`).join('')}</div><div class="row">${link(x.github,'GitHub code')}${link(x.demo,'Live demo')}</div>`),
+  education:()=>cards(d.education,x=>`<h3>${esc(x.degree)}</h3><p>${esc(x.school)}<br>${esc(x.year)}</p><p>${esc(x.notes)}</p>`),
+  certifications:()=>cards([['Certifications',d.certifications],['Achievements',d.achievements]].filter(x=>x[1].length),x=>`<h3>${x[0]}</h3>${lis(x[1].map(i=>i.name))}`),
+  contact:()=>`<div class="cta"><h3>Have a role or project in mind? Send me a message.</h3><p>${esc(p.location)}${p.phone?', '+esc(p.phone):''}</p><div class="row">${link('mailto:'+p.email,'Email '+esc(p.email),'btn pri')}${socials(p)}</div></div>`
+ };
+ const has=id=>shown.some(s=>s.id==id);
+ $('main').innerHTML=`<div class="wrap hero" id="home"><div><h1>${esc(p.name)}</h1><h3>${esc(p.title)}</h3><p class="lead">${esc(p.intro)}</p><div class="row">${has('projects')?'<a class="btn pri" href="#projects">View projects</a>':''}${has('contact')?'<a class="btn" href="#contact">Contact me</a>':''}${socials(p)}</div></div>
+ <div class="photo"><div class="avatar"><span style="grid-area:1/1">${esc(list(p.name,' ').map(w=>w[0]).slice(0,2).join(''))}</span>${url(p.photo)?`<img src="${url(p.photo)}" alt="${esc(p.name)}" onerror="this.remove()">`:''}</div><div class="api" aria-hidden="true">GET /api/developer <b>200 OK</b>\n{ "stack": ".NET Core + Angular",\n  "city": "${esc(p.location)}" }</div></div></div>`+
+ shown.filter(s=>body[s.id]).map(s=>`<section class="wrap" id="${esc(s.id)}"><h2>${esc(s.title)}</h2>${body[s.id]()}</section>`).join('');
+ $('footer .wrap').innerHTML=`<span>© ${new Date().getFullYear()} ${esc(p.name)}</span>${socials(p)}<a class="btn" href="#home">Back to top</a>${admin?'':'<button data-a="login">Admin login</button>'}`;
+}
+
+/* ---------- admin ---------- */
+const F={
+ profile:['name','title','intro:area','email','phone','location','linkedin','github','other','photo:img','resume:pdf'],
+ about:['text:area','strengths:area','interests:area','goals:area'],
+ skills:['category','items:area'],
+ experience:['role','company','duration','points:area','wins:area'],
+ projects:['title','description:area','image:img','tags','features:area','github','demo'],
+ education:['degree','school','year','notes:area'],
+ certifications:['name'],achievements:['name'],
+ theme:['mode:light|dark','primary:color','secondary:color','bg:optional','text:optional','font:Manrope|Sora|Georgia|Verdana','radius:number','space:number'],
+ sections:['title','show:check']};
+const HINT={items:' (comma separated)',tags:' (comma separated)',points:' (one per line)',wins:' (achievements, one per line)',features:' (one per line)',strengths:' (one per line)',interests:' (one per line)',goals:' (one per line)',bg:' (CSS colour, blank = theme default)',text_:'',other:' link',radius:' (px)',space:' (section spacing, px)'};
+function field(g,i,spec,o){
+ const [k,type='text']=spec.split(':'),v=o[k],a=`data-g="${g}" data-i="${i}" data-k="${k}"`,n=k+(HINT[k]||'');
+ if(type=='area')return`<label>${n}<textarea rows="3" ${a}>${esc(v)}</textarea></label>`;
+ if(type=='check')return`<label><input type="checkbox" ${a} ${v?'checked':''}> Show section</label>`;
+ if(type.includes('|'))return`<label>${n}<select ${a}>${type.split('|').map(x=>`<option ${x==v?'selected':''}>${x}</option>`).join('')}</select></label>`;
+ if(type=='img'||type=='pdf')return`<label>${n}: upload ${type=='img'?'JPG, PNG, WebP or GIF, up to 2 MB':'PDF, up to 3 MB'}<input type="file" accept="${type=='img'?'image/jpeg,image/png,image/webp,image/gif':'application/pdf'}" data-type="${type}" ${a}></label>${v?`${type=='img'?`<img src="${url(v)}" alt="Preview" style="max-height:120px">`:'<small>Resume attached</small>'} <button data-a="clear" ${a}>Remove</button>`:''}<label>or file path<input ${a} value="${String(v).startsWith('data:')?'':esc(v)}" placeholder="${String(v).startsWith('data:')?'Uploaded file in use':''}"></label>`;
+ return`<label>${n}<input type="${type=='optional'?'text':type}" ${a} value="${esc(v)}"></label>`;
+}
+function editor(){
+ const top=$('#dlg').scrollTop;
+ const groups=Object.entries(F).map(([g,f])=>{
+  const many=Array.isArray(draft[g]),fixed=g=='sections';
+  const inner=many?draft[g].map((o,i)=>`<fieldset><strong>${esc(o.title||o.name||o.role||o.category||o.degree)}</strong>${f.map(s=>field(g,i,s,o)).join('')}<button data-a="up" data-g="${g}" data-i="${i}" aria-label="Move up">↑</button> <button data-a="down" data-g="${g}" data-i="${i}" aria-label="Move down">↓</button> ${fixed?'':`<button data-a="del" data-g="${g}" data-i="${i}">Delete</button>`}</fieldset>`).join('')+(fixed?'':`<button data-a="add" data-g="${g}">Add new</button>`):f.map(s=>field(g,'',s,draft[g])).join('');
+  return`<details data-d="${g}" ${open.has(g)?'open':''}><summary>${g=='theme'?'Appearance':g[0].toUpperCase()+g.slice(1)}</summary>${inner}</details>`}).join('');
+ $('#dlg').innerHTML=`<div class="bar"><strong>● Signed in as admin</strong><button class="pri" data-a="save">Save changes</button><button data-a="preview">Preview website</button><button data-a="cancel">Cancel</button><button data-a="logout">Logout</button></div>
+ <p><small>Saving changes only this browser. To update the public site, save, choose “Export website” and upload that index.html to GitHub.</small></p>${groups}
+ <div class="row"><button data-a="site">Export website (index.html)</button><button data-a="backup">Export backup</button><label class="btn">Import backup<input type="file" id="imp" accept=".json,application/json"></label><button data-a="reset">Reset to original</button></div>`;
+ $('#dlg').scrollTop=top;
+}
+function dock(preview){$('#dock').hidden=!admin;$('#dock').innerHTML=`<small>● Admin${preview?', previewing unsaved changes':''}</small><button class="pri" data-a="edit">${preview?'Back to editor':'Edit Portfolio'}</button><button data-a="logout">Logout</button>`}
+function idle(){clearTimeout(timer);if(admin)timer=setTimeout(()=>{logout();toast('Logged out after inactivity')},IDLE_MINUTES*60000)}
+function logout(){admin=false;draft=null;clearTimeout(timer);$('#dlg').close();$('#dlg').innerHTML='';render(data);dock()}
+function login(){
+ $('#dlg').innerHTML=`<div id="lf"><h3>Admin login</h3><label>Password<input type="password" id="pw" autocomplete="current-password"></label><p id="err" role="alert"></p><button type="button" class="pri" id="go">Log in</button> <button type="button" data-a="close">Cancel</button></div>`;
+ $('#dlg').showModal();
+ const go=()=>{if($('#pw').value!==ADMIN_PASSWORD){$('#err').textContent='Incorrect credentials. Try again.';return}
+  admin=true;draft=copy(data);render(data);dock();editor();idle()};
+ $('#go').onclick=go;$('#pw').onkeydown=e=>{if(e.key=='Enter'){e.preventDefault();go()}};
+}
+function download(name,text,type){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([text],{type}));a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
+
+document.addEventListener('click',async e=>{
+ if(e.target.closest('nav a')){$('nav').classList.remove('open')}
+ if(e.target.id=='menu'){e.target.setAttribute('aria-expanded',$('nav').classList.toggle('open'));return}
+ const b=e.target.closest('[data-a]');if(!b)return;
+ const {a,g,k}=b.dataset,i=+b.dataset.i;
+ if(a=='login')return login();
+ if(a=='close')return $('#dlg').close();
+ if(!admin)return;
+ if(a=='logout')return logout();
+ if(a=='edit'){draft||=copy(data);editor();dock();return $('#dlg').showModal()}
+ if(a=='preview'){render(draft);$('#dlg').close();return dock(true)}
+ if(a=='cancel'){draft=copy(data);render(data);$('#dlg').close();dock();return}
+ if(a=='save'){try{await db('readwrite',s=>s.put(draft,'data'));data=copy(draft);render(data);toast('Saved in this browser')}catch{toast('Could not save. Browser storage is blocked or full; export a backup.')}return}
+ if(a=='backup')return download('portfolio-backup.json',JSON.stringify(draft),'application/json');
+ if(a=='site'){const json=JSON.stringify(draft).replace(/</g,'\\u003c');return download('index.html',SOURCE.replace(/(<script type="application\/json" id="seed">)[\s\S]*?(<\/script>)/,(m,x,y)=>x+json+y),'text/html')}
+ if(a=='reset'){if(!confirm('Reset all content to the original? This removes your saved browser changes.'))return;try{await db('readwrite',s=>s.delete('data'))}catch{return toast('Reset failed')}data=copy(seed);draft=copy(seed);render(data);toast('Content reset')}
+ if(a=='add')draft[g].push(Object.fromEntries(F[g].map(s=>[s.split(':')[0],''])));
+ if(a=='del'){if(!confirm('Delete this entry?'))return;draft[g].splice(i,1);toast('Deleted. Save changes to keep this.')}
+ if(a=='up'||a=='down'){const j=i+(a=='up'?-1:1),x=draft[g];if(j<0||j>=x.length)return;[x[i],x[j]]=[x[j],x[i]]}
+ if(a=='clear'){if(!confirm('Remove this file?'))return;(b.dataset.i===''?draft[g]:draft[g][i])[k]='';toast('Removed. Save changes to keep this.')}
+ editor();
+});
+const target=el=>el.dataset.i===''?draft[el.dataset.g]:draft[el.dataset.g][el.dataset.i];
+$('#dlg').addEventListener('input',e=>{const el=e.target;if(el.dataset.k&&el.type!='file')target(el)[el.dataset.k]=el.type=='checkbox'?el.checked:el.value});
+$('#dlg').addEventListener('change',async e=>{
+ const el=e.target,f=el.files?.[0];if(!f||!admin)return;
+ if(el.id=='imp'){try{const x=JSON.parse(await f.text());if(!x.profile||!Array.isArray(x.projects))throw 0;draft=merge(DEFAULTS,x);editor();toast('Backup loaded. Save changes to keep it.')}catch{toast('That file is not a valid portfolio backup.')}return}
+ const pdf=el.dataset.type=='pdf';
+ if(!(pdf?f.type=='application/pdf':/^image\/(jpeg|png|webp|gif)$/.test(f.type))||f.size>(pdf?3:2)*1048576){el.value='';return toast(pdf?'Choose a PDF up to 3 MB':'Choose a JPG, PNG, WebP or GIF up to 2 MB')}
+ const r=new FileReader();r.onload=()=>{if(!admin)return;target(el)[el.dataset.k]=r.result;editor();toast(f.name+' added. Save changes to keep it.')};r.onerror=()=>toast('Could not read that file');r.readAsDataURL(f);
+});
+$('#dlg').addEventListener('toggle',e=>{const k=e.target.dataset.d;if(k)e.target.open?open.add(k):open.delete(k)},true);
+$('#dlg').addEventListener('cancel',e=>{if(admin){e.preventDefault();toast('Use Save, Preview or Cancel to close')}});
+['pointerdown','keydown','input','scroll'].forEach(n=>addEventListener(n,idle,true));
+
+render(data);
+db('readonly',s=>s.get('data')).then(x=>{if(x){data=merge(seed,x);if(data.projects.length&&data.projects.every(q=>/^Project title \d$/.test(q.title)))data.projects=copy(seed.projects);render(data)}}).catch(()=>toast('Saved changes could not be loaded; showing original content.'));
+</script>
+</body>
+</html>
